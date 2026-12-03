@@ -33,7 +33,7 @@ jobs:
       uses: jdx/mise-action@v5.5.0
       with:
         cache: false
-        version: 2026.12.1
+        version: 2026.12.2
         mise_toml: |
           [tools]
           "pipx:changes-semver" = "6"
@@ -164,7 +164,7 @@ jobs:
     - name: Install mise
       uses: jdx/mise-action@v5.5.0
       with:
-        version: 2026.12.1
+        version: 2026.12.2
         cache: false
 
     - name: Download the firmware artifacts
@@ -224,7 +224,7 @@ jobs:
     - name: Install mise
       uses: jdx/mise-action@v5.5.0
       with:
-        version: 2026.12.1
+        version: 2026.12.2
         cache: false
 
     - name: Cache the Jekyll dependencies
